@@ -1,0 +1,51 @@
+# Business — Generative Engine Optimization Map
+
+---
+
+## Pages
+
+### Home
+https://example.com
+Lumenis is the premium B2B partner powering beauty brands with energy-based skincare devices. RF, Tripolar &amp; beyond — your brand, our engineering. Start today.
+
+### About Us
+https://example.com/about
+From medical aesthetics to mass-market beauty tech, Lumenis engineers the future of skincare devices. Discover the team and vision behind the world&#39;s fastest device launch partner.
+
+### Technology
+https://example.com/technology
+Explore Lumenis&#39;s proprietary energy-based skincare technologies — clinical-grade RF and Tripolar systems engineered for home use. Superior results, regulatory-ready, brand-exclusive.
+
+### Process
+https://example.com/process
+Lumenis handles R&amp;D, industrial design, compliance, and production so beauty brands focus on selling. See how our end-to-end process makes device launches faster and safer than ever.
+
+### Contact
+https://example.com/contact
+Ready to build a professional-grade beauty device under your brand? Contact Lumenis today and connect with our expert team — your fastest path to market begins right here.
+
+## Legal & Policy
+
+### Privacy Policy
+https://example.com/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://example.com/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://example.com/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About Business
+---
+
+# Additional Resources
+
+- **Sitemap**: https://example.com/sitemap.xml
+- **Robots.txt**: https://example.com/robots.txt
